@@ -1,0 +1,244 @@
+MODULE 1 — Ruby Fundamentals (Foundation for Rails)
+1.1 Ruby Basics
+
+What is Ruby?
+IRB, Ruby files
+Variables, Data types
+Strings, Arrays, Hashes
+Symbols, Booleans :- Immutable (cannot be changed)
+Input/output
+
+1.2 Flow Control
+if/else
+loops (each, while, times)
+case statements
+
+1.3 Methods
+method definitions
+default arguments
+return values
+
+1.4 Object-Oriented Ruby
+Classes & objects
+Instance variables
+Class variables
+Inheritance
+Modules & Mixins
+
+1.5 Important Ruby Concepts
+
+Blocks
+Procs & Lambdas
+Enumerables
+Exception Handling
+File I/O
+Gems & Bundler
+
+MODULE 2 — Rails Basics (Your First Web App)
+
+2.1 Introduction to Rails
+MVC Architecture
+Rails folder structure
+Rails console
+rake tasks / rails tasks
+
+2.2 Creating a Rails Project
+rails new
+server, console, routes
+Gemfile & Bundler
+
+2.3 Controllers
+controller actions
+params
+rendering HTML & JSON
+
+2.4 Views
+ERB templating
+layouts & partials
+helpers
+
+2.5 Models & ActiveRecord
+migrations
+schema
+CRUD operations
+validations
+callbacks (with best practices)
+
+MODULE 3 — Deeper Rails (Professional Level)
+3.1 Routes
+resources
+nested routes
+custom routes
+namespaces
+
+3.2 Associations
+belongs_to
+has_many
+has_one
+has_many :through
+dependent options
+polymorphic associations
+
+3.3 Validations
+presence, uniqueness
+custom validations
+model-level business logic
+
+3.4 ActiveRecord Querying
+where, order
+joins
+includes / eager loading
+scopes
+N+1 query handling
+
+3.5 Form Builders
+form_with
+strong parameters
+form helpers
+
+MODULE 4 — Rails Advanced Topics
+4.1 Background Jobs
+Active Job
+Sidekiq / Redis
+Workers & queues
+
+4.2 Mailers
+ActionMailer
+SMTP setup
+background mail sending
+
+4.3 WebSockets (ActionCable)
+real-time notifications
+chat implementation
+
+4.4 ActiveStorage
+file uploads
+image processing
+Amazon S3 integration
+
+4.5 Turbo + Stimulus (Hotwire)
+turbo frames
+turbo streams
+stimulus controllers
+
+MODULE 5 — Rails Security & Authentication
+5.1 Authentication
+Devise
+JWT tokens
+session-based login
+
+5.2 Authorization
+
+Pundit
+CanCanCan
+role-based access control (RBAC)
+
+5.3 Security Best Practices
+CSRF protection
+Strong parameters
+SQL injection prevention
+rate limiting
+securing APIs
+encrypted credentials
+
+MODULE 6 — Rails API Development
+6.1 API-only Rails mode
+rails new app --api
+controllers
+Jbuilder / RABL
+serializers (fast_jsonapi)
+
+6.2 Token-based Auth (JWT)
+login flow
+refresh tokens
+role-based auth
+
+6.3 Versioned APIs
+v1, v2
+namespace routing
+
+6.4 Pagination + Filtering
+kaminari
+Ransack
+Searchkick (Elasticsearch)
+
+MODULE 7 — Testing (Professional Projects)
+7.1 RSpec
+model specs
+controller specs
+request specs
+factories (FactoryBot)
+
+7.2 Capybara
+system tests
+UI testing
+
+7.3 Minitest
+default Rails tests
+
+MODULE 8 — Performance, Scaling & Deployment
+8.1 Performance
+caching (fragment / action)
+Redis caching
+low latency ActiveRecord
+optimizing SQL queries
+
+8.2 Scaling Rails
+
+horizontal scaling
+load balancing
+background job scaling
+CDN usage
+rate limiting
+Nginx
+
+8.3 Deployment
+Heroku
+Render
+AWS EC2
+Dockerizing Rails
+CI/CD (GitHub Actions)
+
+MODULE 9 — Real-World Project (Portfolio & Job-Ready)
+We will build one complete real production-ready app:
+Choose any:
+Option A: School Management System
+Roles: Owner, Principal, Admin, Teacher, Student, Parent
+Option B: E-commerce
+Products, cart, orders, payments
+Option C: Fintech App (Pay Later style)
+Users → Transactions → Limits → Settlement Jobs
+Option D: Social Media App
+Posts, comments, likes, notifications
+Each project will include:
+Models + Associations
+Authentication
+Authorization
+Background jobs
+File uploads
+APIs
+Admin Dashboard
+Performance tuning
+Deployment
+
+MODULE 10 — Interview Preparation (Rails + Ruby)
+Ruby
+blocks, procs, lambdas
+memory management
+GIL
+metaprogramming
+Rails
+MVC
+lifecycle
+callbacks (when to avoid them)
+ActiveRecord internals
+N+1 queries
+migrations
+environment configs
+background jobs
+scaling questions
+
+🎓 You Will Become Job-Ready After Completing This
+
+If you want, I can make this into a 30-day plan or even a step-by-step daily learning routine.
+

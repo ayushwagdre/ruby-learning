@@ -1,0 +1,57 @@
+An extremely productive web-application framework.
+    Metaprogramming --shortcuts for code generation
+    Active Record :- which saves objects into the database.
+    Convention over configuration
+    Scaffolding:-  crud application
+    Built-in testing : -spec
+    Three environments :-developement , testing , production
+
+
+
+🧨 1. Convention Over Configuration (CoC)
+Model names → singular (User)
+Table names → plural (users)
+Controller names → plural (UsersController)
+Routes follow REST by default
+
+Rails decides your structure:
+app/
+  controllers/
+  models/
+  views/
+  helpers/
+  jobs/
+  channels/
+
+
+IRB, Ruby files     :-
+Variables, Data types :-
+Strings, Arrays, Hashes
+Symbols, Booleans :- Immutable (cannot be changed)
+Input/output
+
+IRB:- Interactive Ruby Ruby code ko turant run karke output de deta hai without creating a file.
+Ruby:- .rb
+
+Types of Variables
+  Local Variable          :=Name must start with lowercase letter or underscore , type we didn;t define
+  Instance Variable (@) :-
+  Class Variable (@@)
+  Global Variable ($)
+
+Data Types in Ruby
+  Basic Data Types:
+  String ----name = "Hello Ruby"
+  Integer ----age = 30
+  Float ----age = 30.3
+  Boolean ----is_valid = true
+  Symbol ----:active Immutable hote h ek br h memeory initazlize hoti h as compare to string are mutable
+  Array :- arr = [1, 2, 3, "ayush", true]
+  Hash :- user = {  name: "Ayush", age: 25, active: true }
+  Nil :-Means nothing.
+
+Variable Interpolation (Very Common in Rails)
+  name = "Ayush"   puts "Hello #{name}"
+
+Type Conversion
+ "10".to_i
